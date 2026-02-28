@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GSTINaddress/GSTINaddress.csproj" />
+  <Project Path="UI/UI.csproj" Id="7d7d2fe7-4d57-4aa2-9907-49bea70326e5" />
+</Solution>

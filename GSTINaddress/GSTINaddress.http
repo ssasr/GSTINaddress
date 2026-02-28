@@ -1,0 +1,6 @@
+@GSTINaddress_HostAddress = http://localhost:5023
+
+GET {{GSTINaddress_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
